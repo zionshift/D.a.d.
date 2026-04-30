@@ -1,0 +1,5 @@
+src/dad/__pycache__/
+src/dad.egg-info/
+tests/__pycache__/
+__pycache__/
+*.pyc
