@@ -1,0 +1,12 @@
+{
+  "dustUsd": 0.30,
+  "coinbase": false,
+  "evm": {
+    "address": "0xYOUR_EVM_WALLET_ADDRESS_HERE",
+    "chains": ["ethereum", "base", "arbitrum", "optimism", "polygon", "bsc"]
+  },
+  "solana": {
+    "address": "YOUR_SOLANA_WALLET_ADDRESS_HERE"
+  },
+  "costBasis": {}
+}
