@@ -1,0 +1,7 @@
+config.json
+etherscan.key
+coinbase.json
+portfolio.html
+history.csv
+*cache*.json
+node_modules/
