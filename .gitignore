@@ -1,0 +1,16 @@
+# Local config + secrets — never commit
+.mcp.json
+config.json
+*.key
+coinbase.json
+
+# Caches + generated
+.screen-cache.json
+.runup-hits.json
+usage.log.jsonl
+__pycache__/
+*.pyc
+
+# Your private research output (keep your own, don't ship)
+reports/*
+!reports/.gitkeep
